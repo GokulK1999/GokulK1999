@@ -3,7 +3,7 @@
 🎓 Computer Science Graduate @ Swinburne University of Technology, Sarawak (2026)
 📍 Singapore | Malaysia | Open to Remote
 💼 Full Stack Developer | Scrum Master | AI Enthusiast
-🏆 2× Dean's List | CGPA 3.75
+🏆 2× Dean's List | GPA 3.75
 
 ---
 
