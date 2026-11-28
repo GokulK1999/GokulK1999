@@ -1,16 +1,14 @@
 # Hi, I'm Gokul Kalla 👋
 
 🎓 Computer Science Graduate @ Swinburne University of Technology, Sarawak (2026)
-📍 Singapore | Malaysia | Open to Remote
+📍 India | Open to Singapore, Malaysia & Remote
 💼 Full Stack Developer | Scrum Master | AI Enthusiast
-🏆 2× Dean's List | GPA 3.75
+🏆 2× Dean's List
 
 ---
 
 ## 🚀 About Me
-I'm a passionate full-stack developer with hands-on experience building
-web and mobile applications from concept to deployment. I love exploring
-AI, LLMs, and building products that create real impact.
+I'm a full-stack developer who builds web applications from concept to deployment, with a focus on payments and AI-powered products. I've shipped a funded AI tourism platform with real users, built booking and payment flows, and I enjoy working on reliable backend systems.
 
 ---
 
@@ -35,6 +33,7 @@ AI, LLMs, and building products that create real impact.
 ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 
 **Database & Cloud**
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
@@ -44,11 +43,14 @@ AI, LLMs, and building products that create real impact.
 
 ## 📌 Featured Projects
 
-🔗 [Singapore Economic Pulse](https://github.com/GokulK1999/singapore-economic-pulse) - React 18 + TypeScript + Highcharts
-> Interactive macroeconomic dashboard visualising Singapore's key economic indicators 2018–2024. Features dark/light mode, animated KPIs, global year filter, COVID impact annotation, and PNG export. | [Live Demo](https://singapore-economic-pulse.vercel.app/)
+🔗 [Payments Ledger API](https://github.com/GokulK1999/payments-ledger-api) — Node.js + TypeScript + PostgreSQL
+> Double-entry ledger with idempotency keys to prevent duplicate transactions, signed webhook verification and ISO 20022 pacs.008 message handling, with automated tests and CI.
 
-🔗 [Metaverse Trail 2.0](https://github.com/GokulK1999) - MERN Stack | Final Year Project
-> Navigating Through Sarawak — React UI, D3.js dashboards, multi-role auth, Agile/Scrum
+🔗 **S-MAP — AI Tourism Platform for Sarawak** — MERN Stack | Billplz payments | LLM assistant
+> Started as my final year project (Metaverse Trail 2.0), received RM20,000 in funding and was showcased at a ministerial-level event. I built the booking, payment and refund workflows, dashboards and AI assistant, and now serve as product owner for Phase 2 with a team of 5 students.
+
+🔗 [Singapore Economic Pulse](https://github.com/GokulK1999/singapore-economic-pulse) — React 18 + TypeScript + Highcharts
+> Interactive macroeconomic dashboard visualising Singapore's key economic indicators 2018–2024. Features dark/light mode, animated KPIs, global year filter, COVID impact annotation, and PNG export. | [Live Demo](https://singapore-economic-pulse.vercel.app/)
 
 🔗 [EcoGear Marketplace](https://github.com/GokulK1999/ecogear-marketplace) — Vue 3 + PHP
 > Sustainable e-commerce marketplace | [Live Demo](https://ecogear-marketplace.vercel.app)
