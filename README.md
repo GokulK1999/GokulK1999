@@ -47,7 +47,7 @@ I'm a full-stack developer who builds web applications from concept to deploymen
 > Double-entry ledger with idempotency keys to prevent duplicate transactions, signed webhook verification and ISO 20022 pacs.008 message handling, with automated tests and CI.
 
 🔗 **S-MAP — AI Tourism Platform for Sarawak** — MERN Stack | Billplz payments | LLM assistant
-> Started as my final year project (Metaverse Trail 2.0), received RM20,000 in funding and was showcased at a ministerial-level event. I built the booking, payment and refund workflows, dashboards and AI assistant, and now serve as product owner for Phase 2 with a team of 5 students.
+> Started as my final year project (Metaverse Trail 2.0), received RM20,000 in funding and was showcased at a ministerial-level event. I built the booking, payment and refund workflows, dashboards and AI assistant, and now serve as product owner for Phase 2 with a team of 5 students. | [Live Demo](https://metaversetrails20.vercel.app/)
 
 🔗 [Singapore Economic Pulse](https://github.com/GokulK1999/singapore-economic-pulse) — React 18 + TypeScript + Highcharts
 > Interactive macroeconomic dashboard visualising Singapore's key economic indicators 2018–2024. Features dark/light mode, animated KPIs, global year filter, COVID impact annotation, and PNG export. | [Live Demo](https://singapore-economic-pulse.vercel.app/)
